@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="黃詠翰的單頁電子名片網站">
+  <title>黃詠翰 | 個人電子名片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+  <canvas id="magicCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到首頁">
+      <span class="brand-mark">H</span>
+      <span data-i18n="brand">黃詠翰</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主選單">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#journey" data-i18n="navJourney">旅程</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="controls" aria-label="網站設定">
+      <button class="control-btn" id="languageToggle" type="button" aria-label="切換語言">EN</button>
+      <button class="control-btn icon-btn" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun">☀</span>
+        <span class="moon">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow shimmer" data-i18n="heroEyebrow">TMU Dentistry Freshman / Athlete / Music Listener</p>
+        <h1 id="hero-title" data-i18n="heroTitle">黃詠翰</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">今年升上北醫牙醫系，帶著球場節奏、音樂靈感與一點神秘魔法，準備把每一天都練成漂亮的作品。</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#contact" data-i18n="heroCta">聯絡我</a>
+          <a class="secondary-action" href="#about" data-i18n="heroSecondary">探索故事</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="黃詠翰個人主視覺">
+        <div class="portrait-frame">
+          <div class="orbital-ring ring-one"></div>
+          <div class="orbital-ring ring-two"></div>
+          <div class="portrait">
+            <div class="portrait-glow"></div>
+            <div class="initials">YH</div>
+            <div class="wand"></div>
+          </div>
+        </div>
+        <div class="floating-card card-score">
+          <span data-i18n="toeicLabel">多益</span>
+          <strong>990</strong>
+        </div>
+        <div class="floating-card card-medal">
+          <span data-i18n="medalLabel">化奧</span>
+          <strong data-i18n="bronze">銅獎</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="興趣列表">
+      <div class="ticker-track">
+        <span data-i18n="interest1">打籃球</span>
+        <span data-i18n="interest2">打排球</span>
+        <span data-i18n="interest3">聽音樂</span>
+        <span data-i18n="interest4">出國旅遊</span>
+        <span data-i18n="interest5">牙醫學探索</span>
+        <span data-i18n="interest6">魔法式筆記</span>
+        <span data-i18n="interest1">打籃球</span>
+        <span data-i18n="interest2">打排球</span>
+        <span data-i18n="interest3">聽音樂</span>
+        <span data-i18n="interest4">出國旅遊</span>
+      </div>
+    </section>
+
+    <section class="section-shell about-grid" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About Me</p>
+        <h2 id="about-title" data-i18n="aboutTitle">把自律練成光，把好奇心磨成刃。</h2>
+      </div>
+
+      <article class="glass-panel profile-panel">
+        <h3 data-i18n="profileTitle">個人摘要</h3>
+        <p data-i18n="profileText">黃詠翰是一位剛升上台北醫學大學牙醫系的新鮮人。平常在籃球場與排球場切換節奏，也喜歡在通勤時整理歌單、把旅行觀察寫成短筆記。</p>
+      </article>
+
+      <article class="glass-panel spell-panel">
+        <h3 data-i18n="spellTitle">今日咒語</h3>
+        <p class="spell-text" data-i18n="spellText">「精準、耐心、亮一點。」</p>
+        <div class="spark-line"></div>
+      </article>
+
+      <article class="stat-card">
+        <span data-i18n="statToeic">TOEIC Score</span>
+        <strong>990</strong>
+      </article>
+
+      <article class="stat-card">
+        <span data-i18n="statOlympiad">Chemistry Olympiad</span>
+        <strong data-i18n="bronzeMedal">Bronze Medal</strong>
+      </article>
+
+      <article class="stat-card">
+        <span data-i18n="statSchool">Next Chapter</span>
+        <strong data-i18n="schoolValue">北醫牙醫系</strong>
+      </article>
+    </section>
+
+    <section class="section-shell story-section" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading centered">
+        <p class="eyebrow" data-i18n="journeyEyebrow">Animated Data</p>
+        <h2 id="journey-title" data-i18n="journeyTitle">黃詠翰的魔法履歷</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-year">2024</span>
+          <h3 data-i18n="timelineOneTitle">化學奧林匹亞銅獎</h3>
+          <p data-i18n="timelineOneText">用實驗精神訓練邏輯，學會在壓力下穩定拆解問題。</p>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-year">2025</span>
+          <h3 data-i18n="timelineTwoTitle">多益滿分 990</h3>
+          <p data-i18n="timelineTwoText">把英文當成世界地圖的鑰匙，旅行、閱讀與學習都更自由。</p>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-year">2026</span>
+          <h3 data-i18n="timelineThreeTitle">升上北醫牙醫系</h3>
+          <p data-i18n="timelineThreeText">準備結合科學、人文與手感，走向專業醫療學習之路。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell skills-section" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="skillsEyebrow">Highlights</p>
+        <h2 id="skills-title" data-i18n="skillsTitle">不只會讀書，也會把生活過得有節奏。</h2>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card">
+          <span class="skill-icon">🏀</span>
+          <h3 data-i18n="skillBasketball">籃球節奏</h3>
+          <p data-i18n="skillBasketballText">擅長觀察場上空間，喜歡傳出讓隊友舒服出手的一球。</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">🏐</span>
+          <h3 data-i18n="skillVolley">排球默契</h3>
+          <p data-i18n="skillVolleyText">享受團隊接發與補位，覺得每一次救球都像小型奇蹟。</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">♪</span>
+          <h3 data-i18n="skillMusic">音樂收藏</h3>
+          <p data-i18n="skillMusicText">從獨立樂團到電影配樂都聽，會替不同心情做專屬歌單。</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">✦</span>
+          <h3 data-i18n="skillTravel">出國旅遊</h3>
+          <p data-i18n="skillTravelText">喜歡觀察城市街角與博物館，把靈感帶回日常筆記。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+        <h2 id="contact-title" data-i18n="contactTitle">想一起討論球賽、音樂或大學生活？</h2>
+        <p class="contact-copy" data-i18n="contactText">這是一份使用假資料完成的電子名片範例，可再替換成真實社群連結、作品集或個人照片。</p>
+      </div>
+
+      <div class="contact-card">
+        <a href="tel:0933967729">
+          <span data-i18n="phoneLabel">電話</span>
+          <strong>0933-967-729</strong>
+        </a>
+        <a href="mailto:yonghan.demo@example.com">
+          <span>Email</span>
+          <strong>yonghan.demo@example.com</strong>
+        </a>
+        <a href="https://www.tmu.edu.tw/" target="_blank" rel="noreferrer">
+          <span data-i18n="schoolLabel">學校</span>
+          <strong data-i18n="schoolFull">台北醫學大學 牙醫系</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footerText">© 2026 黃詠翰。此頁為虛擬資料電子名片範例。</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
